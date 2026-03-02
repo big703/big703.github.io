@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>❤️ 我们的纪念馆</title>
+    <style>
+        body { margin: 0; background: #fff5f7; font-family: 'Helvetica Neue', Arial, sans-serif; color: #555; }
+        .header { height: 40vh; background: #ffafbd; background: linear-gradient(to right, #ffc3a0, #ffafbd); display: flex; align-items: center; justify-content: center; color: white; text-shadow: 0 2px 4px rgba(0,0,0,0.2); }
+        .container { padding: 20px; max-width: 600px; margin: -50px auto 0; background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center; }
+        .photo-area { margin: 20px 0; border: 5px solid #f9f9f9; border-radius: 10px; overflow: hidden; }
+        .photo-area img { width: 100%; display: block; }
+        #timer { font-size: 1.5em; color: #ff4d6d; margin: 20px 0; font-weight: bold; }
+        .message { line-height: 1.8; color: #777; font-style: italic; }
+        .footer { margin-top: 50px; padding-bottom: 30px; font-size: 0.8em; color: #bbb; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>PingSehun ❤️ big 的日常</h1>
+    </div>
+    <div class="container">
+        <div id="timer">我们已经在一起 ...</div>
+        
+        <div class="photo-area">
+            <img src="us.jpg" alt="我们的第一张照片">
+        </div>
+
+        <div class="message">
+            “遇见你之前，世界是黑白的；<br>
+            遇见你之后，全都是粉色的。”
+        </div>
+    </div>
+    <div class="footer">Powered by Love | 2026</div>
+
+    <script>
+        function showTime() {
+            // ⚠️ 记得在这里修改你们在一起的日期！(年, 月-1, 日) 
+            // 比如 5月20日 就要写 (2024, 4, 20) 因为月份是从0开始算的
+            var start = new Date(2024, 4, 20); 
+            var now = new Date();
+            var diff = now - start;
+            var days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            document.getElementById('timer').innerHTML = "我们已经在一起 " + days + " 天了";
+        }
+        setInterval(showTime, 1000);
+        showTime();
+    </script>
+</body>
+</html>
